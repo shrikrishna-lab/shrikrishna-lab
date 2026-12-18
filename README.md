@@ -30,10 +30,12 @@ An AI prompt tool, live at [promptquill.app](https://promptquill.app).
 ### EduTrack ERP
 A student / education management system, live at [edutrack-erp-seven.vercel.app](https://edutrack-erp-seven.vercel.app).
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats — Public Contributions Only
+
+<p align="center"><sub>These cards count public activity only. Most of my work happens in private repositories, so they understate my total contributions — see the contribution graph on my profile for the full picture.</sub></p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shrikrishna-lab&theme=nightowl&hide_border=true&cache_seconds=86400" alt="shrikrishna-lab's GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=shrikrishna-lab&theme=nightowl&hide_border=true&cache_seconds=3600" alt="shrikrishna-lab's GitHub Streak" />
 </p>
 
 <p align="center">
